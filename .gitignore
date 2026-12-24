@@ -1,0 +1,19 @@
+# 大容量データ・生成インデックス
+data/
+indexes/
+*.bin
+*.hdf5
+
+#　ビルド成果物
+build/
+*.o
+*.out
+
+# perfの大容量サンプリングデータ
+perf.data
+perf.data.old
+
+# FIO制御用パイプ
+*.fifo
+
+
